@@ -1,23 +1,42 @@
 {
   "release": {
-    "code": 4,
-    "name": "2.0.1",
+    "code": 5,
+    "name": "2.0.2",
     "apk": "SUL.apk",
-    "sha256": "21fb7d141ad4455eb116017012297432cbdb3357170de24e14894bef8b1b4b60",
+    "sha256": "0f113189ee2773298f143a74e66b57a149421acf9e3c2f22f7e0e045cf1cc793",
     "notes": [
-      "تحديثات تلقائية من داخل SUL",
-      "إصلاح خدمة زر الرئيسية"
+      "تقسيم الشاشة: تطبيقين بنفس الوقت",
+      "شاشة السكون والخلفية: أضف حتى 20 صورة وفيديو",
+      "التواريخ والأيام: رمضان والحج والعيد والهجري على الواجهة",
+      "تنبيه الأذان بشكل جديد",
+      "واجهة «شيلد» الجديدة، ودرج التطبيقات بسهم تحت",
+      "تطبيق SUL Remote يحفظ كل تلفزيوناتك"
     ],
     "notes_en": [
-      "In-app automatic updates",
-      "Fixed the Home button service"
+      "Split screen: two apps at once",
+      "Screensaver and background: add up to 20 photos and videos",
+      "Dates and days: Ramadan, Hajj, Eid and Hijri date on the home screen",
+      "New Adhan alert",
+      "New «Shield» look, and the apps drawer opens with the down arrow",
+      "SUL Remote remembers all your TVs"
     ]
   },
   "iptv": {
-    "code": 3,
-    "name": "2.0.0",
+    "code": 4,
+    "name": "2.0.1",
     "apk": "SUL-IPTV.apk",
-    "sha256": "f8150708ec4e38bd3a5ca3959f52734a3412b8f50a7e3856238cb4bc7ff70f5d",
-    "notes": []
+    "sha256": "429764e12eae4050f9756aac11277a8e3c839eafe0610594a0e956215fd92943",
+    "notes": [
+      "طريقة عرض جديدة: قائمة جانبية، ولكل قسم شكله",
+      "تقديم وترجيع بالأسهم على الجوال",
+      "تنقل أسرع وأنعم، وبحث لكل قسم",
+      "نافذة عائمة وأنت تشاهد"
+    ],
+    "notes_en": [
+      "New layout: a side menu, and each section has its own look",
+      "Seek arrows on phones",
+      "Faster, smoother browsing, and search in each section",
+      "Floating window while you watch"
+    ]
   }
 }
