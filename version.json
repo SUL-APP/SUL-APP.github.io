@@ -1,24 +1,18 @@
 {
   "release": {
-    "code": 5,
-    "name": "2.0.2",
+    "code": 12,
+    "name": "2.0.9",
     "apk": "SUL.apk",
-    "sha256": "0f113189ee2773298f143a74e66b57a149421acf9e3c2f22f7e0e045cf1cc793",
+    "sha256": "9ea3c99c2b227d60508245e2b811f55dd47db0a209470b25c1ad735ad3925764",
     "notes": [
-      "تقسيم الشاشة: تطبيقين بنفس الوقت",
-      "شاشة السكون والخلفية: أضف حتى 20 صورة وفيديو",
-      "التواريخ والأيام: رمضان والحج والعيد والهجري على الواجهة",
-      "تنبيه الأذان بشكل جديد",
-      "واجهة «شيلد» الجديدة، ودرج التطبيقات بسهم تحت",
-      "تطبيق SUL Remote يحفظ كل تلفزيوناتك"
+      "صيغ HDR: زر يفتح صفحة «العرض والصوت» المخفية في بعض الشاشات (مثل TCL)",
+      "IPTV: سرعة التحميل والرفع والتأخير والجودة الفعلية والإطارات تحت معلومات القناة",
+      "IPTV: تنبيه متحرك فوق لما يضعف الاتصال، وتقدر توقفه من الإعدادات"
     ],
     "notes_en": [
-      "Split screen: two apps at once",
-      "Screensaver and background: add up to 20 photos and videos",
-      "Dates and days: Ramadan, Hajj, Eid and Hijri date on the home screen",
-      "New Adhan alert",
-      "New «Shield» look, and the apps drawer opens with the down arrow",
-      "SUL Remote remembers all your TVs"
+      "HDR formats: a button that opens the hidden Display & Sound page on some TVs (like TCL)",
+      "IPTV: download, upload, latency, actual bitrate and frame rate under the channel info",
+      "IPTV: an animated alert at the top when the connection is weak, can be turned off in Settings"
     ]
   },
   "iptv": {
