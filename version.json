@@ -1,18 +1,18 @@
 {
   "release": {
-    "code": 15,
-    "name": "2.0.3",
+    "code": 16,
+    "name": "2.0.4",
     "apk": "SUL.apk",
-    "sha256": "49bddc9047db692b8ccebd732c3bfe236a3bda80bc0e1e6051e76f0bfaeeac28",
+    "sha256": "ba51ca4435f8eef3e67b60a6a79557d2b94e1626c44da9a4b4592997ad37331a",
     "notes": [
-      "صيغ HDR: تختار «تلقائي» أو «يدوي» وتحدد الصيغ اللي تبيها (Dolby Vision و HDR10 و HDR10+ و HLG) من الإعدادات ← النظام والأداء",
-      "IPTV: سرعة التحميل والرفع والتأخير والجودة الفعلية والإطارات تحت معلومات القناة",
-      "IPTV: تنبيه فوق لما يضعف الاتصال وتقدر توقفه من الإعدادات"
+      "IPTV: ما يطيح مع القوائم الكبيرة، وإذا انقطع السيرفر ترجع القناة لحالها",
+      "IPTV: تنقل أنظف بين القنوات، وإضافة الاشتراك أسهل",
+      "الأذان: يوقف من الريموت، وإشعاره شكله جديد ويتلون على حسب الثيم"
     ],
     "notes_en": [
-      "HDR formats: choose Auto or Manual and pick the formats you want (Dolby Vision, HDR10, HDR10+, HLG) in Settings > System & Performance",
-      "IPTV: download, upload, latency, actual bitrate and frame rate under the channel info",
-      "IPTV: an alert at the top when the connection is weak, can be turned off in Settings"
+      "IPTV: no more crashes with large lists, and the channel comes back on its own after a server drop",
+      "IPTV: cleaner channel switching, and adding a subscription is easier",
+      "Adhan: stops from the remote, with a new notification that follows your theme"
     ]
   },
   "iptv": {
