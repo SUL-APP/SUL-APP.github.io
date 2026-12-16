@@ -1,18 +1,20 @@
 {
   "release": {
-    "code": 16,
-    "name": "2.0.4",
+    "code": 25,
+    "name": "2.0.5",
     "apk": "SUL.apk",
-    "sha256": "ba51ca4435f8eef3e67b60a6a79557d2b94e1626c44da9a4b4592997ad37331a",
+    "sha256": "80d3399b3d54db2c5907ec4a3795d041921b09377e03e3065db41b4586490eba",
     "notes": [
-      "IPTV: ما يطيح مع القوائم الكبيرة، وإذا انقطع السيرفر ترجع القناة لحالها",
-      "IPTV: تنقل أنظف بين القنوات، وإضافة الاشتراك أسهل",
-      "الأذان: يوقف من الريموت، وإشعاره شكله جديد ويتلون على حسب الثيم"
+      "IPTV: مشغل جديد، وترجع بالمباشر وتقدمه إذا القناة تسمح",
+      "IPTV: شكلين جديدة لقائمة القنوات فوق الصورة",
+      "الصوت: ما عاد يعلق إذا ضغطت زر الصوت مطول",
+      "المستكشف: مشغل جديد وأخف، وزر HDR يدور لك الجودة لحاله إذا الموقع يوفرها"
     ],
     "notes_en": [
-      "IPTV: no more crashes with large lists, and the channel comes back on its own after a server drop",
-      "IPTV: cleaner channel switching, and adding a subscription is easier",
-      "Adhan: stops from the remote, with a new notification that follows your theme"
+      "IPTV: a new player, with live rewind when the channel allows it",
+      "IPTV: two new channel list layouts over the picture",
+      "Volume: no longer sticks when you hold the volume button",
+      "Explorer: a new, lighter player, and an HDR button that looks for HDR quality when the site offers it"
     ]
   },
   "iptv": {
