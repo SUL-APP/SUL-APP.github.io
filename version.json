@@ -1,21 +1,11 @@
 {
   "release": {
-    "code": 25,
+    "code": 27,
     "name": "2.0.5",
     "apk": "SUL.apk",
-    "sha256": "80d3399b3d54db2c5907ec4a3795d041921b09377e03e3065db41b4586490eba",
-    "notes": [
-      "IPTV: مشغل جديد، وترجع بالمباشر وتقدمه إذا القناة تسمح",
-      "IPTV: شكلين جديدة لقائمة القنوات فوق الصورة",
-      "الصوت: ما عاد يعلق إذا ضغطت زر الصوت مطول",
-      "المستكشف: مشغل جديد وأخف، وزر HDR يدور لك الجودة لحاله إذا الموقع يوفرها"
-    ],
-    "notes_en": [
-      "IPTV: a new player, with live rewind when the channel allows it",
-      "IPTV: two new channel list layouts over the picture",
-      "Volume: no longer sticks when you hold the volume button",
-      "Explorer: a new, lighter player, and an HDR button that looks for HDR quality when the site offers it"
-    ]
+    "sha256": "6c452740897fdcbbd820a98a242c7e4d2962df2770e5ebe29e8cf287ad386c2b",
+    "notes": [],
+    "notes_en": []
   },
   "iptv": {
     "code": 4,
