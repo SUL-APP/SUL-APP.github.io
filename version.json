@@ -1,17 +1,17 @@
 {
   "release": {
-    "code": 27,
-    "name": "2.0.5",
+    "code": 54,
+    "name": "2.0.6",
     "apk": "SUL.apk",
-    "sha256": "6c452740897fdcbbd820a98a242c7e4d2962df2770e5ebe29e8cf287ad386c2b",
+    "sha256": "e682787efaaad251fcfc5b60c7b9e326d8f1bfb8940e6377486ef1a93e56c7d2",
     "notes": [],
     "notes_en": []
   },
   "iptv": {
-    "code": 4,
-    "name": "2.0.1",
+    "code": 5,
+    "name": "2.0.2",
     "apk": "SUL-IPTV.apk",
-    "sha256": "429764e12eae4050f9756aac11277a8e3c839eafe0610594a0e956215fd92943",
+    "sha256": "4a9068dd4dd43ac0db6ba41d37b4e93b729884f91a4414733a136404b5f0597d",
     "notes": [
       "طريقة عرض جديدة: قائمة جانبية، ولكل قسم شكله",
       "تقديم وترجيع بالأسهم على الجوال",
