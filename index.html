@@ -5,6 +5,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="icon" type="image/png" href="icon.png">
 <link rel="apple-touch-icon" href="icon.png">
+<link rel="alternate" hreflang="ar" href="index.html">
+<link rel="alternate" hreflang="en" href="en.html">
 <meta property="og:image" content="icon.png">
 <title>SUL — واجهة التلفزيون</title>
 <meta name="description" content="SUL واجهة لتلفزيونات وبوكسات أندرويد: تطبيقاتك، مشغّل IPTV، مدير ملفات، ومثبّت تطبيقات بكود Downloader.">
@@ -35,7 +37,8 @@
   .card { background: var(--panel); border: 1px solid var(--line); border-radius: 18px; padding: 18px 20px; }
   .card h3 { margin: 0 0 6px; font-size: 20px; }
   .card p { margin: 0; color: var(--mute); font-size: 15.5px; }
-  .ic { font-size: 26px; margin-bottom: 6px; display: block; }
+  .ic { width: 44px; height: 44px; margin-bottom: 10px; border-radius: 13px; display: grid; place-items: center; background: linear-gradient(135deg, #7c3aed40, #a874ff1f); border: 1px solid #5b3fb066; }
+  .ic svg { width: 24px; height: 24px; fill: none; stroke: #c9adff; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
   .dl { display: flex; align-items: center; gap: 16px; padding: 18px 20px; margin: 12px 0; border-radius: 18px; background: var(--panel); border: 2px solid var(--line); color: var(--text); text-decoration: none; outline: none; }
   .dl:focus, .dl:hover { border-color: #fff; background: linear-gradient(90deg, #2b1a5c, #3a1f78); }
   .dl .n { font-size: 22px; font-weight: 800; }
@@ -43,8 +46,8 @@
   .num { flex: none; width: 48px; height: 48px; border-radius: 14px; background: var(--panel2); display: grid; place-items: center; font-weight: 800; font-size: 20px; color: var(--accent); }
   .badge { margin-inline-start: auto; font-size: 13px; padding: 4px 10px; border-radius: 12px; background: #2a2450; color: var(--mute); white-space: nowrap; }
   ol.steps { list-style: none; padding: 0; margin: 0; counter-reset: s; }
-  ol.steps > li { counter-increment: s; position: relative; padding: 16px 64px 16px 18px; margin: 10px 0; background: var(--panel); border: 1px solid var(--line); border-radius: 16px; }
-  ol.steps > li::before { content: counter(s); position: absolute; right: 14px; top: 14px; width: 36px; height: 36px; border-radius: 11px; background: linear-gradient(135deg, var(--accent2), var(--accent)); display: grid; place-items: center; font-weight: 800; }
+  ol.steps > li { counter-increment: s; position: relative; padding-block: 16px; padding-inline: 64px 18px; margin: 10px 0; background: var(--panel); border: 1px solid var(--line); border-radius: 16px; }
+  ol.steps > li::before { content: counter(s); position: absolute; inset-inline-start: 14px; top: 14px; width: 36px; height: 36px; border-radius: 11px; background: linear-gradient(135deg, var(--accent2), var(--accent)); display: grid; place-items: center; font-weight: 800; }
   ol.steps b { color: #fff; }
   code { direction: ltr; unicode-bidi: isolate; display: inline-block; background: #0f0d22; border: 1px solid var(--line); border-radius: 8px; padding: 2px 8px; font-size: 14px; color: #e9e3ff; }
   pre { direction: ltr; text-align: left; background: #0f0d22; border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; overflow-x: auto; font-size: 14px; margin: 10px 0 0; }
@@ -63,8 +66,23 @@
   @media (max-width: 600px) { h1 { font-size: 36px; } .tag { font-size: 17px; } .badge { display: none; } }
   .part { display: flex; align-items: center; gap: 14px; font-size: 34px; font-weight: 800; margin: 0 0 10px; }
   .part .pn { width: 52px; height: 52px; border-radius: 15px; display: grid; place-items: center; font-size: 26px; background: linear-gradient(135deg, var(--accent2), var(--accent)); box-shadow: 0 8px 24px #7c3aed55; }
-  #sul { border-top: none; }
-  #iptv { border-top: 3px solid #2a2350; margin-top: 10px; }
+  .vers { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin: 18px 0 8px; }
+  .ver { display: flex; align-items: center; gap: 16px; padding: 18px 20px; border-radius: 18px; background: var(--panel); border: 2px solid var(--line); color: var(--text); text-decoration: none; outline: none; }
+  .ver:focus, .ver:hover { border-color: #fff; }
+  .ver b { display: block; font-size: 18px; }
+  .ver .v { display: block; font-size: 30px; font-weight: 800; line-height: 1.2; color: #d8c8ff; }
+  .ver .w { display: block; color: var(--mute); font-size: 14px; }
+  ul.news { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+  ul.news li { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 13px 16px; font-size: 16px; }
+  .exp { display: inline-block; font-size: 13px; color: var(--warn); border: 1px solid #fbbf2480; border-radius: 9px; padding: 0 8px; margin-inline-start: 6px; white-space: nowrap; }
+  @media (max-width: 760px) { .vers, ul.news { grid-template-columns: 1fr; } }
+  #new { border-top: none; }
+  .lang { margin-inline-start: auto; align-self: flex-start; display: inline-flex; padding: 4px; gap: 2px; border-radius: 24px; background: var(--panel2); border: 2px solid var(--line); text-decoration: none; outline: none; }
+  [dir=ltr] .lang { flex-direction: row-reverse; }
+  .lang:focus, .lang:hover { border-color: #fff; }
+  .lang b { min-width: 46px; height: 40px; padding: 0 10px; border-radius: 20px; display: grid; place-items: center; font-size: 17px; line-height: 1; color: var(--mute); }
+  .lang b.on { color: #fff; background: linear-gradient(90deg, var(--accent2), var(--accent)); }
+  #iptv, #player, #remote { border-top: 3px solid #2a2350; margin-top: 10px; }
 </style>
 </head>
 <body>
@@ -74,18 +92,48 @@
     <div class="brand">
       <img class="logo" src="icon.png" alt="شعار SUL" width="88" height="88">
       <div><h1>SUL</h1></div>
+      <a class="lang" href="en.html" hreflang="en" aria-label="English" onclick="this.href='en.html'+location.hash"><b class="on">ع</b><b>EN</b></a>
     </div>
-    <p class="tag">واجهة رئيسية لتلفزيونات وبوكسات أندرويد، ومعها SUL IPTV مشغّل IPTV مستقل للجوال والتلفزيون. كلها بالريموت أو باللمس، وبالعربي والإنجليزي.</p>
+    <p class="tag">واجهة رئيسية لتلفزيونات وبوكسات أندرويد، ومعها SUL IPTV مشغّل IPTV مستقل للجوال والتلفزيون، وSUL Player مشغّل فيديو للجوال. كلها بالريموت أو باللمس، وبالعربي والإنجليزي.</p>
     <div class="cta">
-      <a class="btn" href="#sul" autofocus>SUL للتلفزيون</a>
+      <a class="btn" href="#new" autofocus>وش الجديد</a>
+      <a class="btn alt" href="#sul">SUL للتلفزيون</a>
       <a class="btn alt" href="#iptv">SUL IPTV للجوال والتلفزيون</a>
+      <a class="btn alt" href="#player">SUL Player للجوال</a>
       <a class="btn alt" href="#remote">ريموت SUL للجوال</a>
       <a class="btn alt" href="#faq">أسئلة</a>
     </div>
+    <div class="code">كود Downloader <b>9720997</b></div>
   </div>
 </header>
 
 <main>
+<section id="new">
+  <div class="wrap">
+    <h2>وش الجديد</h2>
+    <div class="vers">
+      <a class="ver" href="#sul"><span><b>SUL</b><span class="v">2.0.7</span><span class="w">واجهة التلفزيون والـIPTV داخلها</span></span></a>
+      <a class="ver" href="#iptv"><span><b>SUL IPTV</b><span class="v">2.0.3</span><span class="w">المنفصل للجوال والتلفزيون</span></span></a>
+      <a class="ver" href="#player"><span><b>SUL Player</b><span class="v">1.0.0</span><span class="w">برنامج جديد للجوال</span></span></a>
+    </div>
+    <h3 class="sub2">التحسينات</h3>
+    <ul class="news">
+      <li style="grid-column:1/-1">تحسينات بالأزرار والتحكم في المشغّلات الثلاثة</li>
+      <li>أزرار المشغّل صارت زجاج شفاف في SUL وSUL IPTV، والتنقل بينها أخف</li>
+      <li>قوائمك تفتح على طول بدون انتظار</li>
+      <li>تبدّل بين اشتراكاتك من القائمة الجانبية</li>
+      <li>المربع الصغير يعرض لك القناة قبل ما تدخلها</li>
+      <li>أسماء القنوات والأفلام تطلع كاملة</li>
+      <li>دليل البرامج مرتب وبدون تداخل</li>
+      <li>الشاشة ثابتة وأنت تتنقل بالأفلام والمسلسلات، والتحديد زجاجي بنفسجي</li>
+      <li>في SUL: إذا انتهى رابط الفيديو بالاستكشاف يقول لك بدل الشاشة السوداء</li>
+      <li>زر تحديث القائمة يطلع لحاله إذا نزل جديد باشتراكك <span class="exp">تجريبي</span></li>
+      <li>تنبيه إذا اشتراكك شغال على جهاز ثاني <span class="exp">تجريبي</span></li>
+      <li style="grid-column:1/-1">قناة الصوت وقناة الفيديو: الصورة من قناة والصوت من قناة ثانية، وتثبّت قناة الصوت وتلقاها جاهزة <span class="exp">تجريبي</span></li>
+    </ul>
+  </div>
+</section>
+
 <section id="sul">
   <div class="wrap">
   <div class="part"><span class="pn">1</span>SUL • واجهة التلفزيون</div>
@@ -105,27 +153,27 @@
 
     <h3 class="sub2">وش يسوي SUL</h3>
     <div class="grid">
-      <div class="card"><span class="ic">🏠</span><h3>واجهة رئيسية</h3><p>تطبيقاتك ومفضلتك بـ16 تصميم للواجهة منها «شيلد» الجديدة، ألوان وخطوط، ساعة ومواقيت الصلاة ومعلومات الجهاز. وسهم تحت يفتح كل التطبيقات.</p></div>
-      <div class="card"><span class="ic">🎮</span><h3>ريموت الجوال</h3><p>جوالك يصير ريموت: أزرار ولمس وماوس، وتتنقل بين أكثر من تلفزيون. تفتح تطبيقاتك، وتضيف قوائم القنوات، وتثبّت تطبيقات APK وXAPK، وترفع صور شاشة السكون، وتسرّع التلفزيون، وتصمم الواجهة من جوالك.</p></div>
-      <div class="card"><span class="ic">📱</span><h3>تثبيت واجهة SUL الذكي</h3><p>امسح الرمز من التلفزيون بجوالك: 3 أسئلة بس، والباقي علينا. يفعّل خيارات المطوّر وتصحيح الأخطاء بدالك، وجوالك يصير ريموت بأزرار ولمس وماوس.</p></div>
-      <div class="card"><span class="ic">🌙</span><h3>شاشة السكون والخلفية</h3><p>الواجهة تختفي لحالها وتبان خلفيتك. أضف حتى 20 صورة وفيديو لشاشة السكون و20 للخلفية من جوالك، والوقت من 15 ثانية لين 30 دقيقة.</p></div>
-      <div class="card"><span class="ic">🗓️</span><h3>التواريخ والأيام</h3><p>مربعات داخل الواجهة: باقي على رمضان والعيد والحج، يوم التأسيس واليوم الوطني، والتاريخ الهجري. وتنبيه الأذان من فوق ويختفي بأي زر.</p></div>
-      <div class="card"><span class="ic">📲</span><h3>المشاهدة على جهاز آخر</h3><p>تشوف مباراة بالتلفزيون؟ صوّر الكود بجوالك أو الآيباد أو الكمبيوتر وكمّل من نفس اللحظة، مع كل قنوات الاشتراك على الجوال، وارجع للتلفزيون بضغطة. ويتذكر جهازك إذا حفظت الرابط أو سويت له اختصار على شاشة الجوال.</p></div>
-      <div class="card"><span class="ic">📺</span><h3>مشغّل IPTV</h3><p>أضف قائمة M3U أو بيانات Xtream Codes: قنوات مباشرة، أفلام ومسلسلات، دليل البرامج، المفضلة، وتقليب القنوات بالأسهم. SUL مشغّل فقط ولا يوفّر أي محتوى.</p></div>
-      <div class="card"><span class="ic">▶️</span><h3>مشغّل ذكي</h3><p>يشغّل الروابط والملفات من أي تطبيق، يختار الجودة والصوت والترجمة، يدعم HDR، ويعرض معلومات الاتصال ويحاول يصلح البث لو علق.</p></div>
-      <div class="card"><span class="ic">📁</span><h3>مدير ملفات</h3><p>ملفات الجهاز والفلاشة: فتح، نسخ، نقل، إعادة تسمية، حذف، تحديد الكل. يرسل الملفات لجوالك أو الكمبيوتر برمز QR، ويستقبل منها على نفس الشبكة.</p></div>
-      <div class="card"><span class="ic">⬇️</span><h3>مثبّت التطبيقات</h3><p>اكتب كود Downloader أو رابط صفحة ويجيب لك ملف APK ويثبّته، مع متجر صغير للتطبيقات المعروفة.</p></div>
-      <div class="card"><span class="ic">🔘</span><h3>زر الرئيسية</h3><p>حتى لو جهازك ما يسمح بتغيير الواجهة الافتراضية، SUL يقدر ينفتح من زر الرئيسية بخدمة إمكانية الوصول، ويقدر ينفتح أول ما يشتغل الجهاز.</p></div>
-      <div class="card"><span class="ic">🧹</span><h3>أدوات النظام</h3><p>تنظيف الذاكرة والكاش، إغلاق التطبيقات، المساحة، والإعدادات السريعة من مكان واحد، بصلاحيات SUL المدمجة.</p></div>
-      <div class="card"><span class="ic">🌐</span><h3>عربي وإنجليزي</h3><p>الواجهة كاملة بالعربي أو الإنجليزي، والاتجاه يتغير معها.</p></div>
+      <div class="card"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11 12 4l8 7v8a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1z"/></svg></span><h3>واجهة رئيسية</h3><p>تطبيقاتك ومفضلتك بـ16 تصميم للواجهة منها «شيلد» الجديدة، ألوان وخطوط، ساعة ومواقيت الصلاة ومعلومات الجهاز. وسهم تحت يفتح كل التطبيقات.</p></div>
+      <div class="card"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="4"/><circle cx="12" cy="8" r="2.2"/><path d="M10.5 14h3M10.5 17h3"/></svg></span><h3>ريموت الجوال</h3><p>جوالك يصير ريموت: أزرار ولمس وماوس، وتتنقل بين أكثر من تلفزيون. تفتح تطبيقاتك، وتضيف قوائم القنوات، وتثبّت تطبيقات APK وXAPK، وترفع صور شاشة السكون، وتسرّع التلفزيون، وتصمم الواجهة من جوالك.</p></div>
+      <div class="card"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6.5" y="2.5" width="11" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></svg></span><h3>تثبيت واجهة SUL الذكي</h3><p>امسح الرمز من التلفزيون بجوالك: 3 أسئلة بس، والباقي علينا. يفعّل خيارات المطوّر وتصحيح الأخطاء بدالك، وجوالك يصير ريموت بأزرار ولمس وماوس.</p></div>
+      <div class="card"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.500 10.5z"/></svg></span><h3>شاشة السكون والخلفية</h3><p>الواجهة تختفي لحالها وتبان خلفيتك. أضف حتى 20 صورة وفيديو لشاشة السكون و20 للخلفية من جوالك، والوقت من 15 ثانية لين 30 دقيقة.</p></div>
+      <div class="card"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2.500"/><path d="M4 10h16M8.500 3v4M15.500 3v4"/></svg></span><h3>التواريخ والأيام</h3><p>مربعات داخل الواجهة: باقي على رمضان والعيد والحج، يوم التأسيس واليوم الوطني، والتاريخ الهجري. وتنبيه الأذان من فوق ويختفي بأي زر.</p></div>
+      <div class="card"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.500" y="4" width="14" height="10" rx="2"/><rect x="15" y="9" width="6.500" height="11.500" rx="1.800"/><path d="M6 18h6"/></svg></span><h3>المشاهدة على جهاز آخر</h3><p>تشوف مباراة بالتلفزيون؟ صوّر الكود بجوالك أو الآيباد أو الكمبيوتر وكمّل من نفس اللحظة، مع كل قنوات الاشتراك على الجوال، وارجع للتلفزيون بضغطة. ويتذكر جهازك إذا حفظت الرابط أو سويت له اختصار على شاشة الجوال.</p></div>
+      <div class="card"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="12" rx="2.500"/><path d="M8.500 20.500h7"/></svg></span><h3>مشغّل IPTV</h3><p>أضف قائمة M3U أو بيانات Xtream Codes: قنوات مباشرة، أفلام ومسلسلات، دليل البرامج، المفضلة، وتقليب القنوات بالأسهم. SUL مشغّل فقط ولا يوفّر أي محتوى.</p></div>
+      <div class="card"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M10 8.500v7l5.500-3.500z"/></svg></span><h3>مشغّل ذكي</h3><p>يشغّل الروابط والملفات من أي تطبيق، يختار الجودة والصوت والترجمة، يدعم HDR، ويعرض معلومات الاتصال ويحاول يصلح البث لو علق.</p></div>
+      <div class="card"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.500 7a2 2 0 0 1 2-2h4l2 2.500h7a2 2 0 0 1 2 2V17a2 2 0 0 1-2 2h-13a2 2 0 0 1-2-2z"/></svg></span><h3>مدير ملفات</h3><p>ملفات الجهاز والفلاشة: فتح، نسخ، نقل، إعادة تسمية، حذف، تحديد الكل. يرسل الملفات لجوالك أو الكمبيوتر برمز QR، ويستقبل منها على نفس الشبكة.</p></div>
+      <div class="card"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7.500 11 12 15.500 16.500 11M4.500 19.500h15"/></svg></span><h3>مثبّت التطبيقات</h3><p>اكتب كود Downloader أو رابط صفحة ويجيب لك ملف APK ويثبّته، مع متجر صغير للتطبيقات المعروفة.</p></div>
+      <div class="card"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.500"/></svg></span><h3>زر الرئيسية</h3><p>حتى لو جهازك ما يسمح بتغيير الواجهة الافتراضية، SUL يقدر ينفتح من زر الرئيسية بخدمة إمكانية الوصول، ويقدر ينفتح أول ما يشتغل الجهاز.</p></div>
+      <div class="card"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.800 5.200L19 10l-5.200 1.800L12 17l-1.800-5.200L5 10l5.200-1.800zM18.500 16v5M16 18.500h5"/></svg></span><h3>أدوات النظام</h3><p>تنظيف الذاكرة والكاش، إغلاق التطبيقات، المساحة، والإعدادات السريعة من مكان واحد، بصلاحيات SUL المدمجة.</p></div>
+      <div class="card"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg></span><h3>عربي وإنجليزي</h3><p>الواجهة كاملة بالعربي أو الإنجليزي، والاتجاه يتغير معها.</p></div>
     </div>
 
     <h3 class="sub2" id="download">تنزيل SUL</h3>
     <p class="lead">اختر الملف بالريموت واضغط موافق، وبعد ما يخلص التنزيل اضغط «تثبيت».</p>
     <a class="dl" href="SUL.apk" download>
       <span class="num">1</span>
-      <span><div class="n">SUL</div><div class="d">الواجهة نفسها</div></span>
-      <span class="badge">24.4 MB</span>
+      <span><div class="n">SUL</div><div class="d">الإصدار 2.0.7 • الواجهة نفسها</div></span>
+      <span class="badge">25.2 MB</span>
     </a>
     <a class="dl" href="SUL-Helper.apk" download>
       <span class="num">2</span>
@@ -136,7 +184,7 @@
     <h3 class="sub2" id="install">طريقة تثبيت SUL</h3>
         <ol class="steps">
       <li><b>اسمح بالتثبيت:</b> الإعدادات ← التطبيقات ← الأمان والقيود ← مصادر غير معروفة ← فعّل Downloader.</li>
-      <li><b>أوقف حماية Google Play مؤقتاً:</b> SUL فيه أدوات ADB، فحماية Google Play ممكن ترفض تثبيته. افتح متجر Google Play ← صورة حسابك ← Play Protect ← الإعدادات ⚙ ← أطفِ «فحص التطبيقات باستخدام Play Protect».</li>
+      <li><b>أوقف حماية Google Play مؤقتاً:</b> SUL فيه أدوات ADB، فحماية Google Play ممكن ترفض تثبيته. افتح متجر Google Play ← صورة حسابك ← Play Protect ← الإعدادات ← أطفِ «فحص التطبيقات باستخدام Play Protect».</li>
       <li><b>نزّل SUL:</b> اختر «SUL» من التنزيل فوق ثم «تثبيت».</li>
       <li><b>رجّع حماية Google Play:</b> بعد التثبيت ارجع لنفس المكان وفعّلها.</li>
       <li><b>افتح SUL وامسح الرمز:</b> يطلع على الشاشة رمز «ثبّت واجهة SUL»، امسحه بكاميرا جوالك.</li>
@@ -175,30 +223,30 @@
     </div>
     <h3 class="sub2">وش يسوي SUL IPTV</h3>
     <div class="grid" style="margin-top:16px">
-      <div class="card"><span class="ic">📲</span><h3>المشاهدة على جهاز آخر</h3><p>تشوف مباراة بالتلفزيون؟ صوّر الكود بجوالك أو الآيباد أو الكمبيوتر وكمّل من نفس اللحظة، مع كل قنوات الاشتراك على الجوال، وارجع للتلفزيون بضغطة. ويتذكر جهازك إذا حفظت الرابط أو سويت له اختصار على شاشة الجوال.</p></div>
-      <div class="card"><span class="ic">🎧</span><h3>كل أصوات البث</h3><p>إذا الخادم أو الرسيفر يرسل أكثر من صوت، تطلع لك كلها بأسماء واضحة: عربي وإنجليزي وصوت الملعب. ودمج التعليق العربي بالإنجليزي ميزة تجريبية.</p></div>
-      <div class="card"><span class="ic">🧭</span><h3>طريقة عرض جديدة</h3><p>قائمة جانبية تتوسّع لما توقف عليها، ولكل قسم شكله: القنوات والمباريات بالأخضر وخطوط ملعب، الأفلام بالذهبي والأحمر وشريط فيلم، والمسلسلات بالبنفسجي والوردي.</p></div>
-      <div class="card"><span class="ic">⏩</span><h3>تقديم وترجيع على الجوال</h3><p>وأنت تشوف فيلم أو مسلسل، لمسة على الشاشة تطلع لك أسهم: كل ضغطة 10 ثواني، وبالعربي الأسهم منعكسة مع شريط التقدّم.</p></div>
-      <div class="card"><span class="ic">⚡</span><h3>أسرع وأنعم</h3><p>التنقل بين الأفلام والمسلسلات صار فوري، والصور تنحفظ على الجهاز، والتشغيل يحمّل قبل ما يبدأ عشان ما يقطّع. وكل قسم له بحث خاص فيه.</p></div>
-      <div class="card"><span class="ic">🪟</span><h3>نافذة عائمة</h3><p>اضغط زر الرئيسية وأنت تشاهد، ويكمل الفيديو صغير بزاوية الشاشة فوق أي تطبيق. ترجع للتطبيق ويكمل بالشاشة الكاملة.</p></div>
-      <div class="card"><span class="ic">📋</span><h3>قوائمك كلها</h3><p>رابط M3U أو بيانات Xtream Codes، وأكثر من قائمة مع التبديل بينها. على التلفزيون تقدر تضيف القائمة من جوالك برمز QR بدل الكتابة بالريموت.</p></div>
-      <div class="card"><span class="ic">📺</span><h3>قنوات وأفلام ومسلسلات</h3><p>القنوات المباشرة بأقسامها، والأفلام والمسلسلات بالمواسم والحلقات، والمفضلة و«شوهدت مؤخراً»، والبحث.</p></div>
-      <div class="card"><span class="ic">🗓️</span><h3>دليل البرامج</h3><p>البرنامج الحالي والتالي لكل قناة، وجدول البرامج على التلفزيون، ورابط EPG مخصص لو تبي.</p></div>
-      <div class="card"><span class="ic">👆</span><h3>تقليب القنوات بالسحب</h3><p>وأنت تشاهد: اسحب لفوق للقناة التالية ولتحت للي قبلها، ولمسة وحدة تظهر معلومات القناة. وعلى التلفزيون بالأسهم.</p></div>
-      <div class="card"><span class="ic">📱</span><h3>مناسب لجوالات أندرويد</h3><p>يشتغل بالوضع الطولي والعرضي ويتعدّل على مقاس الشاشة، والمشاهدة تكمل لما تدير الجوال. أزرار رجوع وقائمة القنوات والخيارات فوق، والجودة والصوت تطلع من تحت.</p></div>
-      <div class="card"><span class="ic">🎯</span><h3>الدقة الحقيقية حتى 4K</h3><p>يبين لك دقة البث الحقيقية والترميز ونوع HDR (مثل 4K • HEVC • HDR10) وعدد الإطارات في الثانية ومعدل البت، مو بس اسم القناة. يدعم حتى 4K و HDR10 و HLG.</p></div>
-      <div class="card"><span class="ic">⚙️</span><h3>الجودة والصوت والترجمة</h3><p>اختر جودة البث من الجودات المتوفرة، ومسار الصوت، والترجمة، ونسبة العرض.</p></div>
-      <div class="card"><span class="ic">📶</span><h3>معلومات الاتصال</h3><p>سرعة الاستقبال والإرسال وزمن الاستجابة ومعدل البت والإطارات وقت المشاهدة، وتنبيه لو الاتصال ما يكفي.</p></div>
-      <div class="card"><span class="ic">🧪</span><h3>إصلاح الاتصال (تجريبي)</h3><p>في البث المباشر، لو علقت القناة يحاول يصلحها تلقائياً بخطوات: تغيير DNS، وتنشيط الاتصال، وإعادة الاتصال بجودة مرنة. الميزة تجريبية وتقدر تطفيها من الإعدادات.</p></div>
-      <div class="card"><span class="ic">🔒</span><h3>قفل وترتيب</h3><p>اقفل أي قسم برمز سري، ورتّب القنوات والأقسام على ذوقك.</p></div>
-      <div class="card"><span class="ic">🌐</span><h3>عربي وإنجليزي</h3><p>الواجهة كاملة بالعربي أو الإنجليزي، وتشتغل بالريموت وباللمس.</p></div>
+      <div class="card"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.500" y="4" width="14" height="10" rx="2"/><rect x="15" y="9" width="6.500" height="11.500" rx="1.800"/><path d="M6 18h6"/></svg></span><h3>المشاهدة على جهاز آخر</h3><p>تشوف مباراة بالتلفزيون؟ صوّر الكود بجوالك أو الآيباد أو الكمبيوتر وكمّل من نفس اللحظة، مع كل قنوات الاشتراك على الجوال، وارجع للتلفزيون بضغطة. ويتذكر جهازك إذا حفظت الرابط أو سويت له اختصار على شاشة الجوال.</p></div>
+      <div class="card"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="13.500" width="4.500" height="7" rx="2"/><rect x="16.500" y="13.500" width="4.500" height="7" rx="2"/></svg></span><h3>كل أصوات البث</h3><p>إذا الخادم أو الرسيفر يرسل أكثر من صوت، تطلع لك كلها بأسماء واضحة: عربي وإنجليزي وصوت الملعب. ودمج التعليق العربي بالإنجليزي ميزة تجريبية.</p></div>
+      <div class="card"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2.500"/><path d="M15.500 4v16M6.500 9H12M6.500 13H12"/></svg></span><h3>طريقة عرض جديدة</h3><p>قائمة جانبية تتوسّع لما توقف عليها، ولكل قسم شكله: القنوات والمباريات بالأخضر وخطوط ملعب، الأفلام بالذهبي والأحمر وشريط فيلم، والمسلسلات بالبنفسجي والوردي.</p></div>
+      <div class="card"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6.500v11l7.500-5.500zM12.500 6.500v11l7.500-5.500z"/></svg></span><h3>تقديم وترجيع على الجوال</h3><p>وأنت تشوف فيلم أو مسلسل، لمسة على الشاشة تطلع لك أسهم: كل ضغطة 10 ثواني، وبالعربي الأسهم منعكسة مع شريط التقدّم.</p></div>
+      <div class="card"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2.500 5 13.500h6l-1 8 8-11h-6z"/></svg></span><h3>أسرع وأنعم</h3><p>التنقل بين الأفلام والمسلسلات صار فوري، والصور تنحفظ على الجهاز، والتشغيل يحمّل قبل ما يبدأ عشان ما يقطّع. وكل قسم له بحث خاص فيه.</p></div>
+      <div class="card"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4.500" width="18" height="15" rx="2.500"/><rect x="12" y="11.500" width="6.500" height="5" rx="1"/></svg></span><h3>نافذة عائمة</h3><p>اضغط زر الرئيسية وأنت تشاهد، ويكمل الفيديو صغير بزاوية الشاشة فوق أي تطبيق. ترجع للتطبيق ويكمل بالشاشة الكاملة.</p></div>
+      <div class="card"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11M4.500 6h.01M4.500 12h.01M4.500 18h.01"/></svg></span><h3>قوائمك كلها</h3><p>رابط M3U أو بيانات Xtream Codes، وأكثر من قائمة مع التبديل بينها. على التلفزيون تقدر تضيف القائمة من جوالك برمز QR بدل الكتابة بالريموت.</p></div>
+      <div class="card"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="12" rx="2.500"/><path d="M8.500 20.500h7"/></svg></span><h3>قنوات وأفلام ومسلسلات</h3><p>القنوات المباشرة بأقسامها، والأفلام والمسلسلات بالمواسم والحلقات، والمفضلة و«شوهدت مؤخراً»، والبحث.</p></div>
+      <div class="card"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2.500"/><path d="M4 10h16M8.500 3v4M15.500 3v4"/></svg></span><h3>دليل البرامج</h3><p>البرنامج الحالي والتالي لكل قناة، وجدول البرامج على التلفزيون، ورابط EPG مخصص لو تبي.</p></div>
+      <div class="card"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M8 7l4-4 4 4M8 17l4 4 4-4"/></svg></span><h3>تقليب القنوات بالسحب</h3><p>وأنت تشاهد: اسحب لفوق للقناة التالية ولتحت للي قبلها، ولمسة وحدة تظهر معلومات القناة. وعلى التلفزيون بالأسهم.</p></div>
+      <div class="card"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6.5" y="2.5" width="11" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></svg></span><h3>مناسب لجوالات أندرويد</h3><p>يشتغل بالوضع الطولي والعرضي ويتعدّل على مقاس الشاشة، والمشاهدة تكمل لما تدير الجوال. أزرار رجوع وقائمة القنوات والخيارات فوق، والجودة والصوت تطلع من تحت.</p></div>
+      <div class="card"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="2.500"/><path d="M7 9.500V12h3.500M10.500 9.500v5M14 9.500v5M17.500 9.500 14.500 12l3 2.500"/></svg></span><h3>الدقة الحقيقية حتى 4K</h3><p>يبين لك دقة البث الحقيقية والترميز ونوع HDR (مثل 4K • HEVC • HDR10) وعدد الإطارات في الثانية ومعدل البت، مو بس اسم القناة. يدعم حتى 4K و HDR10 و HLG.</p></div>
+      <div class="card"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M17 7h3M4 12h3M11 12h9M4 17h11M19 17h1"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="12" r="2"/><circle cx="17" cy="17" r="2"/></svg></span><h3>الجودة والصوت والترجمة</h3><p>اختر جودة البث من الجودات المتوفرة، ومسار الصوت، والترجمة، ونسبة العرض.</p></div>
+      <div class="card"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9.500a13 13 0 0 1 18 0M6.200 13a8.500 8.500 0 0 1 11.600 0M9.300 16.300a4 4 0 0 1 5.400 0M12 19.500h.01"/></svg></span><h3>معلومات الاتصال</h3><p>سرعة الاستقبال والإرسال وزمن الاستجابة ومعدل البت والإطارات وقت المشاهدة، وتنبيه لو الاتصال ما يكفي.</p></div>
+      <div class="card"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.500 6.500a4 4 0 0 1 5-1l-2.700 2.700 1.500 1.500L21 7a4 4 0 0 1-5.500 5L8 19.500a2.100 2.100 0 0 1-3-3L12.500 9a4 4 0 0 1 2-2.500z"/></svg></span><h3>إصلاح الاتصال (تجريبي)</h3><p>في البث المباشر، لو علقت القناة يحاول يصلحها تلقائياً بخطوات: تغيير DNS، وتنشيط الاتصال، وإعادة الاتصال بجودة مرنة. الميزة تجريبية وتقدر تطفيها من الإعدادات.</p></div>
+      <div class="card"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10.500" width="14" height="10" rx="2.500"/><path d="M8 10.500V8a4 4 0 0 1 8 0v2.500"/></svg></span><h3>قفل وترتيب</h3><p>اقفل أي قسم برمز سري، ورتّب القنوات والأقسام على ذوقك.</p></div>
+      <div class="card"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg></span><h3>عربي وإنجليزي</h3><p>الواجهة كاملة بالعربي أو الإنجليزي، وتشتغل بالريموت وباللمس.</p></div>
     </div>
 
     <h3 class="sub2" id="iptv-download">تنزيل SUL IPTV</h3>
     <a class="dl" href="SUL-IPTV.apk" download>
       <span class="num">1</span>
-      <span><div class="n">تنزيل SUL IPTV</div><div class="d">أندرويد 8 وأحدث • جوال وتلفزيون</div></span>
-      <span class="badge">22.8 MB</span>
+      <span><div class="n">تنزيل SUL IPTV</div><div class="d">الإصدار 2.0.3 • أندرويد 8 وأحدث • جوال وتلفزيون</div></span>
+      <span class="badge">25.2 MB</span>
     </a>
 
     <h3 class="sub2">طريقة تثبيت SUL IPTV</h3>
@@ -210,9 +258,46 @@
   </div>
 </section>
 
+<section id="player">
+  <div class="wrap">
+  <div class="part"><span class="pn">3</span>SUL Player • مشغّل الجوال</div>
+    <div class="brand" style="margin-bottom:10px">
+      <img class="logo" src="icon-player.png" alt="شعار SUL Player" width="72" height="72" style="width:72px;height:72px">
+      <h3 style="margin:0;font-size:22px">مشغّل فيديو للجوال • تختاره من أي برنامج</h3>
+    </div>
+    <p class="lead">إذا برنامجك يسمح بمشغّل خارجي، اختر SUL Player ويفتح الفيديو فيه على طول. ويشغّل فيديوهات جوالك والروابط بعد. مشغّل فقط ولا يوفّر أي محتوى.</p>
+    <div class="shots" style="margin:16px 0">
+      <img src="img/player-1.jpg" alt="SUL Player على الجوال" loading="lazy">
+    </div>
+    <h3 class="sub2">وش يسوي SUL Player</h3>
+    <div class="grid" style="margin-top:16px">
+      <div class="card"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 5h6v6M19 5l-8.500 8.500M10 5H7a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-3"/></svg></span><h3>من أي برنامج</h3><p>افتح إعدادات برنامجك، واختر «مشغّل خارجي» ثم SUL Player. وأي رابط أو ملف فيديو تقدر تفتحه فيه.</p></div>
+      <div class="card"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M8 7l4-4 4 4M8 17l4 4 4-4"/></svg></span><h3>الصوت والإضاءة بالسحب</h3><p>اسحب فوق وتحت على يمين الشاشة للصوت، وعلى يسارها للإضاءة.</p></div>
+      <div class="card"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6.500v11l7.500-5.500zM12.500 6.500v11l7.500-5.500z"/></svg></span><h3>لمستين = 10 ثواني</h3><p>المس طرف الشاشة مرتين تقدّم أو ترجّع 10 ثواني، ولمسة وحدة تطلع لك الأزرار.</p></div>
+      <div class="card"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10.500" width="14" height="10" rx="2.500"/><path d="M8 10.500V8a4 4 0 0 1 8 0v2.500"/></svg></span><h3>قفل وتدوير</h3><p>قفل اللمس عشان ما تنضغط الشاشة بالغلط، وزر يدوّر الفيديو بالطول أو بالعرض.</p></div>
+      <div class="card"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4.500" width="18" height="15" rx="2.500"/><rect x="12" y="11.500" width="6.500" height="5" rx="1"/></svg></span><h3>نافذة عائمة</h3><p>اطلع من المشغّل ويكمل الفيديو بنافذة صغيرة فوق برامجك.</p></div>
+      <div class="card"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.500"/><path d="M7.500 5v14M16.500 5v14M3 12h4.500M16.500 12H21"/></svg></span><h3>فيديوهاتك وروابطك</h3><p>اختر فيديو من جوالك، أو الصق رابط واضغط تشغيل.</p></div>
+    </div>
+
+    <h3 class="sub2" id="player-download">تنزيل SUL Player</h3>
+    <a class="dl" href="SUL-Player.apk" download>
+      <span class="num">1</span>
+      <span><div class="n">تنزيل SUL Player</div><div class="d">الإصدار 1.0.0 • أندرويد 8 وأحدث • للجوال</div></span>
+      <span class="badge">23.7 MB</span>
+    </a>
+
+    <h3 class="sub2">طريقة تثبيت SUL Player</h3>
+    <ol class="steps">
+      <li><b>نزّله على جوالك:</b> افتح <code>sul-app.github.io</code> من المتصفح ونزّل «SUL Player»، وافتح الملف واضغط «تثبيت» (لو طلب، اسمح للمتصفح بتثبيت التطبيقات).</li>
+      <li><b>اختره من برنامجك:</b> إعدادات البرنامج ← «مشغّل خارجي» ← SUL Player.</li>
+      <li><b>شغّل الفيديو:</b> يفتح في SUL Player على طول، ورجوع يرجّعك لبرنامجك.</li>
+    </ol>
+  </div>
+</section>
+
 <section id="remote">
   <div class="wrap">
-  <div class="part"><span class="pn">3</span>SUL Remote • ريموت الجوال</div>
+  <div class="part"><span class="pn">4</span>SUL Remote • ريموت الجوال</div>
     <div class="brand" style="margin-bottom:10px">
       <img class="logo" src="icon-remote.png" alt="شعار SUL Remote" width="72" height="72" style="width:72px;height:72px">
       <h3 style="margin:0;font-size:22px">تطبيق ريموت للجوال • يتحكم بـ SUL و SUL IPTV</h3>
@@ -223,11 +308,11 @@
     </div>
     <h3 class="sub2">وش يسوي SUL Remote</h3>
     <div class="grid" style="margin-top:16px">
-      <div class="card"><span class="ic">🔢</span><h3>ربط برقم</h3><p>أول مرة يطلع رقم من 4 خانات على شاشة التلفزيون، تكتبه في الجوال مرة وحدة بس.</p></div>
-      <div class="card"><span class="ic">📺</span><h3>كل تلفزيوناتك محفوظة</h3><p>يحفظ كل الأجهزة اللي ربطتها، وتتنقل بينها بضغطة.</p></div>
-      <div class="card"><span class="ic">🎮</span><h3>ريموت كامل</h3><p>أزرار ولمس وماوس، والصوت والتشغيل والتقديم والترجيع.</p></div>
-      <div class="card"><span class="ic">📱</span><h3>تثبيت واجهة SUL الذكي</h3><p>3 أسئلة بس، والباقي علينا: يفعّل خيارات المطوّر وتصحيح الأخطاء بدالك، ويخلّي SUL الواجهة الرئيسية.</p></div>
-      <div class="card"><span class="ic">📦</span><h3>كل شي من جوالك</h3><p>افتح تطبيقاتك، وأضف قوائم القنوات، وثبّت تطبيقات APK وXAPK، وارفع صور شاشة السكون والخلفية، وسرّع التلفزيون، وصمّم الواجهة.</p></div>
+      <div class="card"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4 7 20M17 4l-2 16M4 9h16M3.500 15h16"/></svg></span><h3>ربط برقم</h3><p>أول مرة يطلع رقم من 4 خانات على شاشة التلفزيون، تكتبه في الجوال مرة وحدة بس.</p></div>
+      <div class="card"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="12" rx="2.500"/><path d="M8.500 20.500h7"/></svg></span><h3>كل تلفزيوناتك محفوظة</h3><p>يحفظ كل الأجهزة اللي ربطتها، وتتنقل بينها بضغطة.</p></div>
+      <div class="card"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="4"/><circle cx="12" cy="8" r="2.2"/><path d="M10.5 14h3M10.5 17h3"/></svg></span><h3>ريموت كامل</h3><p>أزرار ولمس وماوس، والصوت والتشغيل والتقديم والترجيع.</p></div>
+      <div class="card"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6.5" y="2.5" width="11" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></svg></span><h3>تثبيت واجهة SUL الذكي</h3><p>3 أسئلة بس، والباقي علينا: يفعّل خيارات المطوّر وتصحيح الأخطاء بدالك، ويخلّي SUL الواجهة الرئيسية.</p></div>
+      <div class="card"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 4.500v9L12 21l-8-4.500v-9zM4 7.500l8 4.500 8-4.500M12 12v9"/></svg></span><h3>كل شي من جوالك</h3><p>افتح تطبيقاتك، وأضف قوائم القنوات، وثبّت تطبيقات APK وXAPK، وارفع صور شاشة السكون والخلفية، وسرّع التلفزيون، وصمّم الواجهة.</p></div>
     </div>
 
     <h3 class="sub2" id="remote-download">تنزيل SUL Remote</h3>

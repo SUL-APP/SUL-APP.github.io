@@ -1,26 +1,46 @@
 {
   "release": {
-    "code": 54,
-    "name": "2.0.6",
+    "code": 97,
+    "name": "2.0.7",
     "apk": "SUL.apk",
-    "sha256": "e682787efaaad251fcfc5b60c7b9e326d8f1bfb8940e6377486ef1a93e56c7d2",
-    "notes": [],
-    "notes_en": []
-  },
-  "iptv": {
-    "code": 5,
-    "name": "2.0.2",
-    "apk": "SUL-IPTV.apk",
-    "sha256": "4a9068dd4dd43ac0db6ba41d37b4e93b729884f91a4414733a136404b5f0597d",
+    "sha256": "d2eccac8b80fc1e2c7c70c8c78ef1d68db7e1c79a1a532a1077c126f99ea14dc",
     "notes": [
-      "طريقة عرض جديدة: قائمة جانبية، ولكل قسم شكله",
-      "تقديم وترجيع بالأسهم على الجوال",
-      "تنقل أسرع وأنعم، وبحث لكل قسم"
+      "أزرار المشغل شفافة وأخف بالتنقل",
+      "القوائم تفتح على طول",
+      "معاينة القناة قبل ما تدخلها",
+      "زر يطلع لك إذا فيه جديد بقائمتك (تجريبي)",
+      "تنبيه إذا اشتراكك شغال على جهاز ثاني (تجريبي)",
+      "صوت من قناة وصورة من قناة ثانية (تجريبي)"
     ],
     "notes_en": [
-      "New layout: a side menu, and each section has its own look",
-      "Seek arrows on phones",
-      "Faster, smoother browsing, and search in each section"
+      "Clear glass player buttons that move faster",
+      "Playlists open right away",
+      "Preview a channel before opening it",
+      "A button appears when your playlist has something new (experimental)",
+      "Alert when your subscription is in use on another device (experimental)",
+      "Audio from one channel, picture from another (experimental)"
+    ]
+  },
+  "iptv": {
+    "code": 19,
+    "name": "2.0.3",
+    "apk": "SUL-IPTV.apk",
+    "sha256": "ccb5f5b7e262775872ce5dccf2c3a3a0defb8433accaf045b6fa844f33bce593",
+    "notes": [
+      "أزرار المشغل شفافة وأخف بالتنقل",
+      "القوائم تفتح على طول",
+      "معاينة القناة قبل ما تدخلها",
+      "زر يطلع لك إذا فيه جديد بقائمتك (تجريبي)",
+      "تنبيه إذا اشتراكك شغال على جهاز ثاني (تجريبي)",
+      "صوت من قناة وصورة من قناة ثانية (تجريبي)"
+    ],
+    "notes_en": [
+      "Clear glass player buttons that move faster",
+      "Playlists open right away",
+      "Preview a channel before opening it",
+      "A button appears when your playlist has something new (experimental)",
+      "Alert when your subscription is in use on another device (experimental)",
+      "Audio from one channel, picture from another (experimental)"
     ]
   }
 }
