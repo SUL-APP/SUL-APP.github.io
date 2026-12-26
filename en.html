@@ -83,6 +83,8 @@
   .lang b { min-width: 46px; height: 40px; padding: 0 10px; border-radius: 20px; display: grid; place-items: center; font-size: 17px; line-height: 1; color: var(--mute); }
   .lang b.on { color: #fff; background: linear-gradient(90deg, var(--accent2), var(--accent)); }
   #iptv, #player, #remote { border-top: 3px solid #2a2350; margin-top: 10px; }
+.synclead{max-width:760px;margin:0 0 18px;line-height:1.9}.sync{margin:0 0 22px;padding:0;list-style:none;counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}.sync li{counter-increment:s;position:relative;padding:16px 16px 16px;padding-inline-start:56px;border:1px solid rgba(155,107,255,.35);border-radius:16px;background:rgba(155,107,255,.08);line-height:1.8}.sync li::before{content:counter(s);position:absolute;inset-inline-start:14px;top:16px;width:30px;height:30px;border-radius:50%;background:#7c3aed;color:#fff;font-weight:800;text-align:center;line-height:30px}
+.syncnote{margin:14px 0 26px;padding:14px 18px;border:1px solid rgba(255,176,32,.45);border-radius:14px;background:rgba(255,176,32,.08);line-height:1.9}
 </style>
 </head>
 <body>
@@ -112,12 +114,28 @@
   <div class="wrap">
     <h2>What's new</h2>
     <div class="vers">
-      <a class="ver" href="#sul"><span><b>SUL</b><span class="v">2.0.7</span><span class="w">TV launcher with IPTV built in</span></span></a>
-      <a class="ver" href="#iptv"><span><b>SUL IPTV</b><span class="v">2.0.3</span><span class="w">Standalone, for phone and TV</span></span></a>
+      <a class="ver" href="#sul"><span><b>SUL</b><span class="v">2.0.8</span><span class="w">TV launcher with IPTV built in</span></span></a>
+      <a class="ver" href="#iptv"><span><b>SUL IPTV</b><span class="v">2.0.4</span><span class="w">Standalone, for phone and TV</span></span></a>
       <a class="ver" href="#player"><span><b>SUL Player</b><span class="v">1.0.0</span><span class="w">New app for phone and TV</span></span></a>
     </div>
-    <h3 class="sub2">Improvements</h3>
+    <h3 class="sub2">The new commentary sync</h3>
+    <p class="synclead">Watch the match on one channel and hear the commentary from another. The app lines them up by itself, so there is nothing to adjust by hand.</p>
+    <ol class="sync">
+      <li>Open the match on the channel with the picture you like</li>
+      <li>Press the left arrow and open the audio button</li>
+      <li>Pick a commentary channel that is showing the same match</li>
+      <li>Keep watching with the original sound. When “Synced” appears, the commentary comes in by itself</li>
+    </ol>
     <ul class="news">
+      <li>It usually takes half a minute to a minute, depending on your connection</li>
+      <li>It keeps checking during the match and corrects itself if the stream shifts</li>
+      <li>Pin the commentary channel once and find it ready for every match</li>
+      <li>Want to adjust it yourself? Delay the commentary or bring it 5 seconds earlier from the same menu</li>
+    </ul>
+    <p class="syncnote"><b>Note:</b> some subscriptions don't accept the sync data, so the feature won't work with them. That comes from the subscription, not the app.</p>
+    <h3 class="sub2">Other improvements</h3>
+    <ul class="news">
+      <li>A Trailer button for movies and series that have one</li>
       <li style="grid-column:1/-1">Better buttons and controls in all three players</li>
       <li>Player buttons are now clear glass in SUL and SUL IPTV, and moving between them is lighter</li>
       <li>Your playlists open right away, no waiting</li>
@@ -129,7 +147,6 @@
       <li>In SUL: if a video link in Explorer has expired, it tells you instead of showing a black screen</li>
       <li>An update button appears by itself when your subscription has something new <span class="exp">Experimental</span></li>
       <li>An alert when your subscription is in use on another device <span class="exp">Experimental</span></li>
-      <li style="grid-column:1/-1">Audio channel and video channel: picture from one channel and sound from another. Pin the audio channel and it's ready next time <span class="exp">Experimental</span></li>
     </ul>
   </div>
 </section>
@@ -172,7 +189,7 @@
     <p class="lead">Pick the file with your remote and press OK. When the download finishes, press “Install”.</p>
     <a class="dl" href="SUL.apk" download>
       <span class="num">1</span>
-      <span><div class="n">SUL</div><div class="d">Version 2.0.7 • The launcher itself</div></span>
+      <span><div class="n">SUL</div><div class="d">Version 2.0.8 • The launcher itself</div></span>
       <span class="badge">25.2 MB</span>
     </a>
     <a class="dl" href="SUL-Helper.apk" download>
@@ -245,7 +262,7 @@
     <h3 class="sub2" id="iptv-download">Download SUL IPTV</h3>
     <a class="dl" href="SUL-IPTV.apk" download>
       <span class="num">1</span>
-      <span><div class="n">Download SUL IPTV</div><div class="d">Version 2.0.3 • Android 8 and later • Phone and TV</div></span>
+      <span><div class="n">Download SUL IPTV</div><div class="d">Version 2.0.4 • Android 8 and later • Phone and TV</div></span>
       <span class="badge">25.2 MB</span>
     </a>
 

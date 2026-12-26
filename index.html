@@ -83,6 +83,8 @@
   .lang b { min-width: 46px; height: 40px; padding: 0 10px; border-radius: 20px; display: grid; place-items: center; font-size: 17px; line-height: 1; color: var(--mute); }
   .lang b.on { color: #fff; background: linear-gradient(90deg, var(--accent2), var(--accent)); }
   #iptv, #player, #remote { border-top: 3px solid #2a2350; margin-top: 10px; }
+.synclead{max-width:760px;margin:0 0 18px;line-height:1.9}.sync{margin:0 0 22px;padding:0;list-style:none;counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}.sync li{counter-increment:s;position:relative;padding:16px 16px 16px;padding-inline-start:56px;border:1px solid rgba(155,107,255,.35);border-radius:16px;background:rgba(155,107,255,.08);line-height:1.8}.sync li::before{content:counter(s);position:absolute;inset-inline-start:14px;top:16px;width:30px;height:30px;border-radius:50%;background:#7c3aed;color:#fff;font-weight:800;text-align:center;line-height:30px}
+.syncnote{margin:14px 0 26px;padding:14px 18px;border:1px solid rgba(255,176,32,.45);border-radius:14px;background:rgba(255,176,32,.08);line-height:1.9}
 </style>
 </head>
 <body>
@@ -112,12 +114,28 @@
   <div class="wrap">
     <h2>وش الجديد</h2>
     <div class="vers">
-      <a class="ver" href="#sul"><span><b>SUL</b><span class="v">2.0.7</span><span class="w">واجهة التلفزيون والـIPTV داخلها</span></span></a>
-      <a class="ver" href="#iptv"><span><b>SUL IPTV</b><span class="v">2.0.3</span><span class="w">المنفصل للجوال والتلفزيون</span></span></a>
+      <a class="ver" href="#sul"><span><b>SUL</b><span class="v">2.0.8</span><span class="w">واجهة التلفزيون والـIPTV داخلها</span></span></a>
+      <a class="ver" href="#iptv"><span><b>SUL IPTV</b><span class="v">2.0.4</span><span class="w">المنفصل للجوال والتلفزيون</span></span></a>
       <a class="ver" href="#player"><span><b>SUL Player</b><span class="v">1.0.0</span><span class="w">برنامج جديد للجوال والتلفزيون</span></span></a>
     </div>
-    <h3 class="sub2">التحسينات</h3>
+    <h3 class="sub2">مزامنة المعلق الجديدة</h3>
+    <p class="synclead">تتفرج على المباراة من قناة، وتسمع المعلق من قناة ثانية، والبرنامج يضبطهم على بعض لحاله. ما تحتاج تقدم ولا تأخر بيدك.</p>
+    <ol class="sync">
+      <li>افتح المباراة على القناة اللي تعجبك صورتها</li>
+      <li>اضغط السهم اليسار وادخل زر الصوت</li>
+      <li>اختر قناة المعلق، وتكون تعرض نفس المباراة</li>
+      <li>كمّل مباراتك بصوتها الأصلي، ولما تطلع «نجحت المزامنة» يدخل المعلق لحاله</li>
+    </ol>
     <ul class="news">
+      <li>تاخذ غالباً من نص دقيقة إلى دقيقة، حسب النت</li>
+      <li>يتابع نفسه طول المباراة، ولو تحرك البث يرجع يضبطه</li>
+      <li>ثبّت قناة المعلق مرة وتلقاها جاهزة كل مباراة</li>
+      <li>تبي تعدل بنفسك؟ أخّر المعلق أو قدّمه 5 ثواني من نفس القائمة</li>
+    </ul>
+    <p class="syncnote"><b>تنويه:</b> بعض الاشتراكات ما تقبل بيانات المزامنة، فما تشتغل معها الميزة. هذا من الاشتراك نفسه مو من البرنامج.</p>
+    <h3 class="sub2">تحسينات ثانية</h3>
+    <ul class="news">
+      <li>زر الإعلان للأفلام والمسلسلات اللي لها إعلان</li>
       <li style="grid-column:1/-1">تحسينات بالأزرار والتحكم في المشغّلات الثلاثة</li>
       <li>أزرار المشغّل صارت زجاج شفاف في SUL وSUL IPTV، والتنقل بينها أخف</li>
       <li>قوائمك تفتح على طول بدون انتظار</li>
@@ -129,7 +147,6 @@
       <li>في SUL: إذا انتهى رابط الفيديو بالاستكشاف يقول لك بدل الشاشة السوداء</li>
       <li>زر تحديث القائمة يطلع لحاله إذا نزل جديد باشتراكك <span class="exp">تجريبي</span></li>
       <li>تنبيه إذا اشتراكك شغال على جهاز ثاني <span class="exp">تجريبي</span></li>
-      <li style="grid-column:1/-1">قناة الصوت وقناة الفيديو: الصورة من قناة والصوت من قناة ثانية، وتثبّت قناة الصوت وتلقاها جاهزة <span class="exp">تجريبي</span></li>
     </ul>
   </div>
 </section>
@@ -172,7 +189,7 @@
     <p class="lead">اختر الملف بالريموت واضغط موافق، وبعد ما يخلص التنزيل اضغط «تثبيت».</p>
     <a class="dl" href="SUL.apk" download>
       <span class="num">1</span>
-      <span><div class="n">SUL</div><div class="d">الإصدار 2.0.7 • الواجهة نفسها</div></span>
+      <span><div class="n">SUL</div><div class="d">الإصدار 2.0.8 • الواجهة نفسها</div></span>
       <span class="badge">25.2 MB</span>
     </a>
     <a class="dl" href="SUL-Helper.apk" download>
@@ -245,7 +262,7 @@
     <h3 class="sub2" id="iptv-download">تنزيل SUL IPTV</h3>
     <a class="dl" href="SUL-IPTV.apk" download>
       <span class="num">1</span>
-      <span><div class="n">تنزيل SUL IPTV</div><div class="d">الإصدار 2.0.3 • أندرويد 8 وأحدث • جوال وتلفزيون</div></span>
+      <span><div class="n">تنزيل SUL IPTV</div><div class="d">الإصدار 2.0.4 • أندرويد 8 وأحدث • جوال وتلفزيون</div></span>
       <span class="badge">25.2 MB</span>
     </a>
 

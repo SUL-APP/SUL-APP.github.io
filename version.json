@@ -1,46 +1,46 @@
 {
   "release": {
-    "code": 97,
-    "name": "2.0.7",
+    "code": 132,
+    "name": "2.0.8",
     "apk": "SUL.apk",
-    "sha256": "d2eccac8b80fc1e2c7c70c8c78ef1d68db7e1c79a1a532a1077c126f99ea14dc",
+    "sha256": "e9a219f456adbaf465a55aea8df4f7141ae2052bec408301398896d407f10b09",
     "notes": [
-      "أزرار المشغل شفافة وأخف بالتنقل",
-      "القوائم تفتح على طول",
-      "معاينة القناة قبل ما تدخلها",
-      "زر يطلع لك إذا فيه جديد بقائمتك (تجريبي)",
-      "تنبيه إذا اشتراكك شغال على جهاز ثاني (تجريبي)",
-      "صوت من قناة وصورة من قناة ثانية (تجريبي)"
+      "مزامنة جديدة للمعلق: صورة من قناة ومعلق من قناة ثانية",
+      "افتح المباراة، ثم زر الصوت، واختر قناة المعلق",
+      "يضبط لحاله، وصوت المباراة يبقى لين تنجح المزامنة",
+      "تقدر تأخر المعلق أو تقدمه 5 ثواني",
+      "تنويه: بعض الاشتراكات ما تقبل بيانات المزامنة",
+      "زر الإعلان للأفلام والمسلسلات"
     ],
     "notes_en": [
-      "Clear glass player buttons that move faster",
-      "Playlists open right away",
-      "Preview a channel before opening it",
-      "A button appears when your playlist has something new (experimental)",
-      "Alert when your subscription is in use on another device (experimental)",
-      "Audio from one channel, picture from another (experimental)"
+      "New commentary sync: picture from one channel, commentary from another",
+      "Open the match, press the audio button and pick the commentary channel",
+      "It lines up by itself, and the match sound stays until it's synced",
+      "You can delay the commentary or bring it 5 seconds earlier",
+      "Note: some subscriptions don't accept the sync data",
+      "Trailer button for movies and series"
     ]
   },
   "iptv": {
-    "code": 19,
-    "name": "2.0.3",
+    "code": 20,
+    "name": "2.0.4",
     "apk": "SUL-IPTV.apk",
-    "sha256": "ccb5f5b7e262775872ce5dccf2c3a3a0defb8433accaf045b6fa844f33bce593",
+    "sha256": "36f7a50419647e39c9223d1599f36cb8e132dbb50291a982ff0c57b48bad0462",
     "notes": [
-      "أزرار المشغل شفافة وأخف بالتنقل",
-      "القوائم تفتح على طول",
-      "معاينة القناة قبل ما تدخلها",
-      "زر يطلع لك إذا فيه جديد بقائمتك (تجريبي)",
-      "تنبيه إذا اشتراكك شغال على جهاز ثاني (تجريبي)",
-      "صوت من قناة وصورة من قناة ثانية (تجريبي)"
+      "مزامنة جديدة للمعلق: صورة من قناة ومعلق من قناة ثانية",
+      "افتح المباراة، ثم زر الصوت، واختر قناة المعلق",
+      "يضبط لحاله، وصوت المباراة يبقى لين تنجح المزامنة",
+      "تقدر تأخر المعلق أو تقدمه 5 ثواني",
+      "تنويه: بعض الاشتراكات ما تقبل بيانات المزامنة",
+      "زر الإعلان للأفلام والمسلسلات"
     ],
     "notes_en": [
-      "Clear glass player buttons that move faster",
-      "Playlists open right away",
-      "Preview a channel before opening it",
-      "A button appears when your playlist has something new (experimental)",
-      "Alert when your subscription is in use on another device (experimental)",
-      "Audio from one channel, picture from another (experimental)"
+      "New commentary sync: picture from one channel, commentary from another",
+      "Open the match, press the audio button and pick the commentary channel",
+      "It lines up by itself, and the match sound stays until it's synced",
+      "You can delay the commentary or bring it 5 seconds earlier",
+      "Note: some subscriptions don't accept the sync data",
+      "Trailer button for movies and series"
     ]
   }
 }
