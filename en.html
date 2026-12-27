@@ -85,6 +85,7 @@
   #iptv, #player, #remote { border-top: 3px solid #2a2350; margin-top: 10px; }
 .synclead{max-width:760px;margin:0 0 18px;line-height:1.9}.sync{margin:0 0 22px;padding:0;list-style:none;counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}.sync li{counter-increment:s;position:relative;padding:16px 16px 16px;padding-inline-start:56px;border:1px solid rgba(155,107,255,.35);border-radius:16px;background:rgba(155,107,255,.08);line-height:1.8}.sync li::before{content:counter(s);position:absolute;inset-inline-start:14px;top:16px;width:30px;height:30px;border-radius:50%;background:#7c3aed;color:#fff;font-weight:800;text-align:center;line-height:30px}
 .syncnote{margin:14px 0 26px;padding:14px 18px;border:1px solid rgba(255,176,32,.45);border-radius:14px;background:rgba(255,176,32,.08);line-height:1.9}
+.synch{margin:22px 0 8px;font-size:18px;color:#d8c8ff}.synch+.synclead{color:var(--mute);margin:0 0 12px}
 </style>
 </head>
 <body>
@@ -99,6 +100,7 @@
     <p class="tag">A home screen for Android TVs and boxes, along with SUL IPTV, a standalone IPTV player for phone and TV, and SUL Player, a video player for phone and TV. Everything works by remote or touch, in Arabic and English.</p>
     <div class="cta">
       <a class="btn" href="#new" autofocus>What's new</a>
+      <a class="btn alt" href="#commentary">Commentary guide</a>
       <a class="btn alt" href="#sul">SUL for TV</a>
       <a class="btn alt" href="#iptv">SUL IPTV for phone and TV</a>
       <a class="btn alt" href="#player">SUL Player for phone and TV</a>
@@ -118,21 +120,50 @@
       <a class="ver" href="#iptv"><span><b>SUL IPTV</b><span class="v">2.0.5</span><span class="w">Standalone, for phone and TV</span></span></a>
       <a class="ver" href="#player"><span><b>SUL Player</b><span class="v">1.0.0</span><span class="w">New app for phone and TV</span></span></a>
     </div>
-    <h3 class="sub2">The new commentary sync</h3>
-    <p class="synclead">Watch the match on one channel and hear the commentary from another. The app lines them up by itself, so there is nothing to adjust by hand.</p>
+    <h3 class="sub2" id="commentary">Commentary <span class="exp">Beta</span></h3>
+    <p class="synclead">Watch the match on the channel with the picture you like and hear the commentary from another channel showing the same match. The app lines the sound up with the picture by itself. Available in SUL and SUL IPTV, on live channels.</p>
+    <h4 class="synch">First time: add a commentary channel</h4>
     <ol class="sync">
       <li>Open the match on the channel with the picture you like</li>
-      <li>Press the left arrow and open the audio button</li>
-      <li>Pick a commentary channel that is showing the same match</li>
-      <li>Keep watching with the original sound. When “Synced” appears, the commentary comes in by itself</li>
+      <li>Press the right arrow on the remote and open the audio button</li>
+      <li>Choose “Pick a channel from the lists” and select a commentary channel showing the same match</li>
+      <li>Keep watching with the original sound. When “Synced” appears, the commentary comes in by itself and the channel is saved</li>
     </ol>
+    <h4 class="synch">Let it run by itself</h4>
+    <p class="synclead">Set it up once, and the commentary starts for every match without touching anything.</p>
+    <ol class="sync">
+      <li>In SUL IPTV open Settings, then “Commentary”</li>
+      <li>Turn on “Automatic”</li>
+      <li>Check that the commentary channels you want are under “Your saved channels”. You can add and remove them on the same page</li>
+      <li>Open any match. The app looks for it on your saved channels and starts the commentary by itself</li>
+    </ol>
+    <h4 class="synch">When a break comes on</h4>
+    <p class="synclead">This happens by itself while Commentary is on for the channel.</p>
+    <ol class="sync">
+      <li>A break or the studio comes on: the channel’s own sound returns</li>
+      <li>The commentary button shows “Waiting for match”</li>
+      <li>The match is back: the commentary returns with it</li>
+    </ol>
+    <h4 class="synch">The commentary button in the player</h4>
+    <p class="synclead">The microphone button turns commentary on and off for the open channel, and shows its status:</p>
     <ul class="news">
-      <li>It usually takes half a minute to a minute, depending on your connection</li>
-      <li>It keeps checking during the match and corrects itself if the stream shifts</li>
-      <li>Pin the commentary channel once and find it ready for every match</li>
-      <li>Want to adjust it yourself? Delay the commentary or bring it 5 seconds earlier from the same menu</li>
+      <li><b>Looking for the match:</b> searching for a channel showing your match</li>
+      <li><b>On:</b> the commentary is in step with the picture</li>
+      <li><b>Waiting for match:</b> a break or the studio, it returns with the match</li>
+      <li><b>No match:</b> your match was not found on your channels, so you hear the channel’s own sound</li>
+      <li><b>This time only:</b> you started it yourself from the audio button</li>
+      <li><b>Off:</b> commentary is off for this channel</li>
     </ul>
-    <p class="syncnote"><b>Note:</b> some subscriptions don't accept the sync data, so the feature won't work with them. That comes from the subscription, not the app.</p>
+    <h4 class="synch">Good to know</h4>
+    <ul class="news">
+      <li>Syncing usually takes half a minute to a minute, depending on your connection</li>
+      <li>It keeps checking during the match and corrects itself if the stream shifts</li>
+      <li>It works with one subscription, and with two the second one shows up under the audio button, so you can take the commentary from it</li>
+      <li>“Automatic” works on sports channels</li>
+      <li>Want to adjust it yourself? Delay the commentary or bring it 5 seconds earlier from the audio menu</li>
+      <li>Want the channel’s sound back? Choose “Back to the channel’s own audio” from the audio button</li>
+    </ul>
+    <p class="syncnote"><b>Note:</b> some subscriptions don't accept the sync data, so the feature won't work with them. That comes from the subscription, not the app. The app is a player only, and the channels come from your own subscription.</p>
     <h3 class="sub2">Other improvements</h3>
     <ul class="news">
       <li>A Trailer button for movies and series that have one</li>
