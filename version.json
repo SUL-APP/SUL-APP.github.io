@@ -1,46 +1,18 @@
 {
   "release": {
-    "code": 132,
-    "name": "2.0.8",
+    "code": 162,
+    "name": "2.0.9",
     "apk": "SUL.apk",
-    "sha256": "e9a219f456adbaf465a55aea8df4f7141ae2052bec408301398896d407f10b09",
-    "notes": [
-      "مزامنة جديدة للمعلق: صورة من قناة ومعلق من قناة ثانية",
-      "افتح المباراة، ثم زر الصوت، واختر قناة المعلق",
-      "يضبط لحاله، وصوت المباراة يبقى لين تنجح المزامنة",
-      "تقدر تأخر المعلق أو تقدمه 5 ثواني",
-      "تنويه: بعض الاشتراكات ما تقبل بيانات المزامنة",
-      "زر الإعلان للأفلام والمسلسلات"
-    ],
-    "notes_en": [
-      "New commentary sync: picture from one channel, commentary from another",
-      "Open the match, press the audio button and pick the commentary channel",
-      "It lines up by itself, and the match sound stays until it's synced",
-      "You can delay the commentary or bring it 5 seconds earlier",
-      "Note: some subscriptions don't accept the sync data",
-      "Trailer button for movies and series"
-    ]
+    "sha256": "147264cbb2b26cbd9d607b19ba0d8cf2061aedb34570d71f6d7f5398fb3f5270",
+    "notes": [],
+    "notes_en": []
   },
   "iptv": {
-    "code": 20,
-    "name": "2.0.4",
+    "code": 30,
+    "name": "2.0.5",
     "apk": "SUL-IPTV.apk",
-    "sha256": "36f7a50419647e39c9223d1599f36cb8e132dbb50291a982ff0c57b48bad0462",
-    "notes": [
-      "مزامنة جديدة للمعلق: صورة من قناة ومعلق من قناة ثانية",
-      "افتح المباراة، ثم زر الصوت، واختر قناة المعلق",
-      "يضبط لحاله، وصوت المباراة يبقى لين تنجح المزامنة",
-      "تقدر تأخر المعلق أو تقدمه 5 ثواني",
-      "تنويه: بعض الاشتراكات ما تقبل بيانات المزامنة",
-      "زر الإعلان للأفلام والمسلسلات"
-    ],
-    "notes_en": [
-      "New commentary sync: picture from one channel, commentary from another",
-      "Open the match, press the audio button and pick the commentary channel",
-      "It lines up by itself, and the match sound stays until it's synced",
-      "You can delay the commentary or bring it 5 seconds earlier",
-      "Note: some subscriptions don't accept the sync data",
-      "Trailer button for movies and series"
-    ]
+    "sha256": "fd59cd1556d4ff545ad678d7dce3a724105f943be605cb5bb292324cdc2a5338",
+    "notes": [],
+    "notes_en": []
   }
 }
